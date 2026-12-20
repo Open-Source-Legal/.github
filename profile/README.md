@@ -33,7 +33,7 @@ DATA MODEL      contract-data-model · PlasmaPDF
 | Parse | **[Doc Chipper](https://github.com/Open-Source-Legal/doc-chipper)** | Stateless document parsing: PDF, DOCX, TXT and Markdown in; text, token layout and structure out. | MIT |
 | Parse | **[Warp-Ingest](https://github.com/Open-Source-Legal/Warp-Ingest)** | Deterministic, rule-based PDF parser: layout, structure and hierarchy with no GPU. | Apache-2.0 |
 | Parse | **[docxodus-service](https://github.com/Open-Source-Legal/docxodus-service)** | DOCX parsing microservice: text, structure and character-offset annotations. | AGPL-3.0 |
-| Parse | **[privacy-filter](https://github.com/Open-Source-Legal/privacy-filter)** | PII detection microservice: plain text in, detection spans out. | — |
+| Parse | **[privacy-filter](https://github.com/Open-Source-Legal/privacy-filter)** | PII detection microservice: plain text in, detection spans out. | MIT |
 | Extract | **[Tabula Razer](https://github.com/Open-Source-Legal/tabula-razer)** | Structured extraction: run a fieldset across a corpus and get grounded JSONL per field. | MIT |
 | Data model | **[contract-data-model](https://github.com/Open-Source-Legal/contract-data-model)** | The shared data model: token layers, annotations and relationships as Python types and JSON Schema. | MIT |
 | Data model | **[PlasmaPDF](https://github.com/JSv4/PlasmaPDF)** | Converts between text spans and positioned PDF tokens, so a model's answer can be drawn on the page. | MIT |
