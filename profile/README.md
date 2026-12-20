@@ -38,7 +38,7 @@ DATA MODEL      contract-data-model · PlasmaPDF
 | Data model | **[contract-data-model](https://github.com/Open-Source-Legal/contract-data-model)** | The shared data model: token layers, annotations and relationships as Python types and JSON Schema. | MIT |
 | Data model | **[PlasmaPDF](https://github.com/JSv4/PlasmaPDF)** | Converts between text spans and positioned PDF tokens, so a model's answer can be drawn on the page. | MIT |
 | Display | **[react-contract-annotate](https://github.com/Open-Source-Legal/react-contract-annotate)** | Control-free React viewer and annotator for PDF and DOCX. | MIT |
-| Display | **[react-docxodus-viewer](https://github.com/JSv4/react-docxodus-viewer)** | React component for viewing and comparing DOCX in the browser. | — |
+| Display | **[react-docxodus-viewer](https://github.com/JSv4/react-docxodus-viewer)** | React component for viewing and comparing DOCX in the browser. | MIT |
 | Display | **[CAML](https://github.com/Open-Source-Legal/caml)** | Corpus Article Markup Language: a markdown superset for legal articles and knowledge bases. | MIT |
 | Display | **[OS-Legal-Style](https://github.com/Open-Source-Legal/OS-Legal-Style)** | React component library and design system shared by the projects above. | MIT |
 | Content | **[authority-packs](https://github.com/Open-Source-Legal/authority-packs)** | Curated bodies of law and citation taxonomies for OpenContracts citation enrichment. | CC BY-SA 4.0 |
